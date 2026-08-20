@@ -1,0 +1,9 @@
+output "card1-HDMI-A-1" {
+    position x=1920 y=0
+    mode "1920x1080"
+}
+
+output "card1-DP-1" {
+    position x=0 y=0
+    mode "1920x1080"
+}
